@@ -1,0 +1,42 @@
+------------------------------------
+Problematica:
+    La empresa SuperTech es perdiendo dinero porque las transacciones desde moneda internacional
+    ha muchos errores del personal al realizar calculos a mano de Euro, Dolar a peso mexicano
+    en los pagos de importaciones.
+------------------------------------
+
+------------------------------------
+Algoritmo:
+    1. Definir calor del tipo de cambio 
+    2. Solicitar el tipo de conversion (Euro a MxN o Dolar a MxN)
+    3. Solicitar el monto a convertir.
+    4. Realizar la conversion utilizando el tipo de cambio asignado
+    5. Mostrar resultado
+------------------------------------
+
+------------------------------------
+Pseudocodigo:
+
+Inicio
+    
+    Paso 1
+        Definir tipo de cambio eur_a_mxn = 23.70
+        Definir tipo de cambio dls_a_mxn = 20.75
+
+    Paso 2
+        Solicitar al usuario el tipo de cambio (EUR/USD)
+
+    Paso 3
+        Mensaje "Ingrese el monto a convertir"
+    
+    Paso 4,5
+        Si tipo-conversion == "EUR"
+            Calcular "Resultado" = Euro * monto
+            Mostrar "El total convertido seria: ", Resultado
+        contrario
+            Calcular "Resultado" = Dolar * monto
+            Mostrar "El total convertido seria: ", Resultado
+        Sino
+            Mostrar " Conversion invalida"
+        Fin Si
+Fin
